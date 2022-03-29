@@ -1,3 +1,5 @@
+# The Blind 50  
+
 ## Sequences
 Arrays and strings are the most common types of questions to be found in interviews; gaining familiarity with them will help in building strong fundamentals to better handle tougher questions.
 
