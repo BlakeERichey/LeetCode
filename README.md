@@ -12,7 +12,7 @@ Arrays and strings are the most common types of questions to be found in intervi
 | Valid Parentheses                                         | Easy       | [Link](https://leetcode.com/problems/valid-parentheses/)                                               | ✔️         |
 | Maximum Subarray                                          | Easy       | [Link](https://leetcode.com/problems/maximum-subarray/)                                                | ✔️         |
 | Product of Array Except Self                              | Medium     | [Link](https://leetcode.com/problems/product-of-array-except-self/)                                    | ✔️         |
-| 3Sum                                                      | Medium     | [Link](https://leetcode.com/problems/3sum/)                                                            |           |
+| 3Sum                                                      | Medium     | [Link](https://leetcode.com/problems/3sum/)                                                            | ✔️         |
 | Merge Intervals                                           | Medium     | [Link](https://leetcode.com/problems/merge-intervals/)                                                 |           |
 | Group Anagrams                                            | Medium     | [Link](https://leetcode.com/problems/group-anagrams/)                                                  |           |
 
