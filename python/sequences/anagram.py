@@ -5,7 +5,7 @@ An Anagram is a word or phrase formed by rearranging the letters of a
 different word or phrase, typically using all the original letters exactly once.
 """
 
-def isAnagram(self, s: str, t: str) -> bool:
+def isAnagram(s: str, t: str) -> bool:
     """
         Time: O(n)
         Space: O(n) - Number of unique characters in both strings

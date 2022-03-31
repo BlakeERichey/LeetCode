@@ -13,7 +13,7 @@ len(nums) >= 2
 """
 
 
-def product_except_self(self, nums: List[int]) -> List[int]:
+def product_except_self(nums: List[int]) -> List[int]:
     """
         Time: O(n)
         Space: O(1) - excluding result array

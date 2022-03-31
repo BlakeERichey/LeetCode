@@ -18,7 +18,7 @@ Arrays and strings are the most common types of questions to be found in intervi
 
 ### Optional
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
-| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | --------- |
+| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
 | Maximum Product Subarray                                  | Medium     | [Link](https://leetcode.com/problems/maximum-product-subarray/)                                        | ✔️         |
 | Search in Rotated Sorted Array                            | Medium     | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array/)                                  |           |
 
@@ -26,8 +26,8 @@ Arrays and strings are the most common types of questions to be found in intervi
 Next is Linked lists, strings and matrix-based questions. The goal is to learn the common routines dealing with Linked lists, traversing matrices and sequence analysis (arrays/strings) techniques such as sliding window, Linked list traversal and matrix traversal.
 
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
-| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | --------- |
-| Reverse a Linked List                                     | Easy       | [Link](https://leetcode.com/problems/reverse-linked-list/)                                             |           |
+| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
+| Reverse a Linked List                                     | Easy       | [Link](https://leetcode.com/problems/reverse-linked-list/)                                             | ✔️         |
 | Detect Cycle in a Linked List                             | Easy       | [Link](https://leetcode.com/problems/linked-list-cycle/)                                               |           |
 | Container With Most Water                                 | Medium     | [Link](https://leetcode.com/problems/container-with-most-water/)                                       |           |
 | Find Minimum in Rotated Sorted Array                      | Medium     | [Link](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)                            |           |
@@ -43,7 +43,7 @@ Next is Linked lists, strings and matrix-based questions. The goal is to learn t
 Next, data structures like trees, graphs and heaps. You should be familiar with the various tree traversal (in-order, pre-order, post-order) algorithms and graph traversal algorithms such as breadth-first search and depth-first search. In my experience, using more advanced graph algorithms (Dijkstra's and Floyd-Warshall) is quite rare and usually not necessary.
 
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
-| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | --------- |
+| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
 | Invert/Flip Binary Tree                                   | Easy       | [Link](https://leetcode.com/problems/invert-binary-tree/)                                              |           |
 | Validate Binary Search Tree                               | Medium     | [Link](https://leetcode.com/problems/validate-binary-search-tree/)                                     |           |
 | Non-overlapping Intervals                                 | Medium     | [Link](https://leetcode.com/problems/non-overlapping-intervals/)                                       |           |
@@ -56,7 +56,7 @@ Next, data structures like trees, graphs and heaps. You should be familiar with 
 
 ### Optional
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
-| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | --------- |
+| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
 | Maximum Depth of Binary Tree                              | Easy       | [Link](https://leetcode.com/problems/maximum-depth-of-binary-tree/)                                    |           |
 | Same Tree                                                 | Easy       | [Link](https://leetcode.com/problems/same-tree/)                                                       |           |
 | Binary Tree Level Order Traversal                         | Medium     | [Link](https://leetcode.com/problems/binary-tree-level-order-traversal/)                               |           |
@@ -66,7 +66,7 @@ Next, data structures like trees, graphs and heaps. You should be familiar with 
 Data structure questions with increased diversity and difficulty.
 
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
-| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | --------- |
+| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
 | Subtree of Another Tree                                   | Easy       | [Link](https://leetcode.com/problems/subtree-of-another-tree/)                                         |           |
 | Lowest Common Ancestor of BST                             | Easy       | [Link](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)                  |           |
 | Implement Trie (Prefix Tree)                              | Medium     | [Link](https://leetcode.com/problems/implement-trie-prefix-tree/)                                      |           |
@@ -79,7 +79,7 @@ Data structure questions with increased diversity and difficulty.
 | Word Search II                                            | Hard       | [Link](https://leetcode.com/problems/word-search-ii/)                                                  |           |
 ### Optional
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
-| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | --------- |
+| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
 | Meeting Rooms                                             | Easy       | [Link (Premium)](https://leetcode.com/problems/meeting-rooms/)                                         |           |
 | Meeting Rooms II                                          | Medium     | [Link (Premium)](https://leetcode.com/problems/meeting-rooms-ii/)                                      |           |
 | Graph Valid Tree                                          | Medium     | [Link (Premium)](https://leetcode.com/problems/graph-valid-tree/)                                      |           |
@@ -94,7 +94,7 @@ DP questions can be hard to master and the best way to get better at them is... 
 Practically speaking the return of investment (ROI) on studying and practicing for DP questions is very low. Hence DP questions are less important/optional and you should only do them if you have time to spare and you're very keen to have all bases covered (and interviewing with Google).
 
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
-| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | --------- |
+| --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
 | Climbing Stairs                                           | Easy       | [Link](https://leetcode.com/problems/climbing-stairs/)                                                 |           |
 | Coin Change                                               | Medium     | [Link](https://leetcode.com/problems/coin-change/)                                                     |           |
 | Longest Increasing Subsequence                            | Medium     | [Link](https://leetcode.com/problems/longest-increasing-subsequence/)                                  |           |

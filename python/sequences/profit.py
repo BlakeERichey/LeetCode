@@ -9,7 +9,7 @@ Return the maximum profit you can achieve from this transaction.
 If you cannot achieve any profit, return 0.
 """
 
-def maxProfit(self, prices: List[int]) -> int:
+def maxProfit(prices: List[int]) -> int:
   """
     Time: O(n)
     Space: O(1)

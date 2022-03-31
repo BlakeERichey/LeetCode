@@ -6,7 +6,7 @@ such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.
 Notice that the solution set must not contain duplicate triplets.
 """
 
-def threeSum(self, nums: List[int]) -> List[List[int]]:
+def threeSum(nums: List[int]) -> List[List[int]]:
     if len(nums) <= 2:
         return []
     

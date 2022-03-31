@@ -12,7 +12,7 @@ Output: [[1,6],[8,10],[15,18]]
 Explanation: Since intervals [1,3] and [2,6] overlaps, merge them into [1,6].
 """
 
-def merge(self, intervals: List[List[int]]) -> List[List[int]]:
+def merge(intervals: List[List[int]]) -> List[List[int]]:
     """
         Time: O(nlogn)
         Space: O(n)

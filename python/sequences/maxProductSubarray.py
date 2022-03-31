@@ -7,7 +7,7 @@ The test cases are generated so that the answer will fit in a 32-bit integer.
 A subarray is a contiguous subsequence of the array.
 """
 
-def maxProduct(self, nums: List[int]) -> int:
+def maxProduct(nums: List[int]) -> int:
     """
         Time: O(n)
         Space: O(1)

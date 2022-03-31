@@ -5,7 +5,7 @@ Given an integer array nums, find the contiguous subarray
 A subarray is a contiguous part of an array.
 """
 
-def max_subarray(self, nums: List[int]) -> int:
+def max_subarray(nums: List[int]) -> int:
     """
         Time: O(n)
         Space: O(1)

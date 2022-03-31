@@ -9,7 +9,7 @@ Constraints:
 strs[i] consists of lowercase English letters.
 """
 
-def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
+def groupAnagrams(strs: List[str]) -> List[List[str]]:
     """
         Time: O(n*k)
         Space: O(n)
