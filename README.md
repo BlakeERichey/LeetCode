@@ -19,7 +19,7 @@ Arrays and strings are the most common types of questions to be found in intervi
 ### Optional
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
 | --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | --------- |
-| Maximum Product Subarray                                  | Medium     | [Link](https://leetcode.com/problems/maximum-product-subarray/)                                        |           |
+| Maximum Product Subarray                                  | Medium     | [Link](https://leetcode.com/problems/maximum-product-subarray/)                                        | ✔️         |
 | Search in Rotated Sorted Array                            | Medium     | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array/)                                  |           |
 
 ## Data structures
