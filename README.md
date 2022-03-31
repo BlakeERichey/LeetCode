@@ -14,7 +14,7 @@ Arrays and strings are the most common types of questions to be found in intervi
 | Product of Array Except Self                              | Medium     | [Link](https://leetcode.com/problems/product-of-array-except-self/)                                    | ✔️         |
 | 3Sum                                                      | Medium     | [Link](https://leetcode.com/problems/3sum/)                                                            | ✔️         |
 | Merge Intervals                                           | Medium     | [Link](https://leetcode.com/problems/merge-intervals/)                                                 | ✔️         |
-| Group Anagrams                                            | Medium     | [Link](https://leetcode.com/problems/group-anagrams/)                                                  |           |
+| Group Anagrams                                            | Medium     | [Link](https://leetcode.com/problems/group-anagrams/)                                                  | ✔️         |
 
 ### Optional
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
