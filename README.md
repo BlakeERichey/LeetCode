@@ -20,7 +20,7 @@ Arrays and strings are the most common types of questions to be found in intervi
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
 | --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
 | Maximum Product Subarray                                  | Medium     | [Link](https://leetcode.com/problems/maximum-product-subarray/)                                        | ✔️         |
-| Search in Rotated Sorted Array                            | Medium     | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array/)                                  |           |
+| Search in Rotated Sorted Array                            | Medium     | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array/)                                  | ✔️         |
 
 ## Data structures
 Next is Linked lists, strings and matrix-based questions. The goal is to learn the common routines dealing with Linked lists, traversing matrices and sequence analysis (arrays/strings) techniques such as sliding window, Linked list traversal and matrix traversal.
