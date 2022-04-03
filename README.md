@@ -33,8 +33,8 @@ Next is Linked lists, strings and matrix-based questions. The goal is to learn t
 | Find Minimum in Rotated Sorted Array                      | Medium     | [Link](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)                            | ✔️         |
 | Longest Repeating Character Replacement                   | Medium     | [Link](https://leetcode.com/problems/longest-repeating-character-replacement/)                         | ✔️         |
 | Longest Substring Without Repeating Characters            | Medium     | [Link](https://leetcode.com/problems/longest-substring-without-repeating-characters/)                  | ✔️         |
-| Number of Islands                                         | Medium     | [Link](https://leetcode.com/problems/number-of-islands/)                                               |           |
-| Remove Nth Node From End Of List                          | Medium     | [Link](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)                                |           |
+| Number of Islands                                         | Medium     | [Link](https://leetcode.com/problems/number-of-islands/)                                               | ✔️         |
+| Remove Nth Node From End Of List                          | Medium     | [Link](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)                                | ✔️         |
 | Palindromic Substrings                                    | Medium     | [Link](https://leetcode.com/problems/palindromic-substrings/)                                          |           |
 | Pacific Atlantic Water Flow                               | Medium     | [Link](https://leetcode.com/problems/pacific-atlantic-water-flow/)                                     |           |
 | Minimum Window Substring                                  | Hard       | [Link](https://leetcode.com/problems/minimum-window-substring/)                                        |           |
