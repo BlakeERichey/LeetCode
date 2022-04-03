@@ -28,11 +28,11 @@ Next is Linked lists, strings and matrix-based questions. The goal is to learn t
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
 | --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
 | Reverse a Linked List                                     | Easy       | [Link](https://leetcode.com/problems/reverse-linked-list/)                                             | ✔️         |
-| Detect Cycle in a Linked List                             | Easy       | [Link](https://leetcode.com/problems/linked-list-cycle/)                                               |           |
-| Container With Most Water                                 | Medium     | [Link](https://leetcode.com/problems/container-with-most-water/)                                       |           |
-| Find Minimum in Rotated Sorted Array                      | Medium     | [Link](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)                            |           |
-| Longest Repeating Character Replacement                   | Medium     | [Link](https://leetcode.com/problems/longest-repeating-character-replacement/)                         |           |
-| Longest Substring Without Repeating Characters            | Medium     | [Link](https://leetcode.com/problems/longest-substring-without-repeating-characters/)                  |           |
+| Detect Cycle in a Linked List                             | Easy       | [Link](https://leetcode.com/problems/linked-list-cycle/)                                               | ✔️         |
+| Container With Most Water                                 | Medium     | [Link](https://leetcode.com/problems/container-with-most-water/)                                       | ✔️         |
+| Find Minimum in Rotated Sorted Array                      | Medium     | [Link](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)                            | ✔️         |
+| Longest Repeating Character Replacement                   | Medium     | [Link](https://leetcode.com/problems/longest-repeating-character-replacement/)                         | ✔️         |
+| Longest Substring Without Repeating Characters            | Medium     | [Link](https://leetcode.com/problems/longest-substring-without-repeating-characters/)                  | ✔️         |
 | Number of Islands                                         | Medium     | [Link](https://leetcode.com/problems/number-of-islands/)                                               |           |
 | Remove Nth Node From End Of List                          | Medium     | [Link](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)                                |           |
 | Palindromic Substrings                                    | Medium     | [Link](https://leetcode.com/problems/palindromic-substrings/)                                          |           |
