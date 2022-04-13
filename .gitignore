@@ -2,6 +2,7 @@
 .vscode
 .DS_Store
 Untitled.ipynb
+workspace/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
