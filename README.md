@@ -48,7 +48,7 @@ Next, data structures like trees, graphs and heaps. You should be familiar with 
 | Validate Binary Search Tree                               | Medium     | [Link](https://leetcode.com/problems/validate-binary-search-tree/)                                     | ✔️         |
 | Non-overlapping Intervals                                 | Medium     | [Link](https://leetcode.com/problems/non-overlapping-intervals/)                                       | ✔️         |
 | Construct Binary Tree from Preorder and Inorder Traversal | Medium     | [Link](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)       |           |
-| Top K Frequent Elements                                   | Medium     | [Link](https://leetcode.com/problems/top-k-frequent-elements/)                                         |           |
+| Top K Frequent Elements                                   | Medium     | [Link](https://leetcode.com/problems/top-k-frequent-elements/)                                         | ✔️         |
 | Clone Graph                                               | Medium     | [Link](https://leetcode.com/problems/clone-graph/)                                                     |           |
 | Course Schedule                                           | Medium     | [Link](https://leetcode.com/problems/course-schedule/)                                                 |           |
 | Serialize and Deserialize Binary Tree                     | Hard       | [Link](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)                           |           |
