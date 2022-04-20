@@ -37,7 +37,7 @@ Next is Linked lists, strings and matrix-based questions. The goal is to learn t
 | Remove Nth Node From End Of List                          | Medium     | [Link](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)                                | ✔️         |
 | Palindromic Substrings                                    | Medium     | [Link](https://leetcode.com/problems/palindromic-substrings/)                                          |           |
 | Pacific Atlantic Water Flow                               | Medium     | [Link](https://leetcode.com/problems/pacific-atlantic-water-flow/)                                     | ✔️         |
-| Minimum Window Substring                                  | Hard       | [Link](https://leetcode.com/problems/minimum-window-substring/)                                        |           |
+| Minimum Window Substring                                  | Hard       | [Link](https://leetcode.com/problems/minimum-window-substring/)                                        | ✔️         |
 
 ## Non-linear data structures
 Next, data structures like trees, graphs and heaps. You should be familiar with the various tree traversal (in-order, pre-order, post-order) algorithms and graph traversal algorithms such as breadth-first search and depth-first search. In my experience, using more advanced graph algorithms (Dijkstra's and Floyd-Warshall) is quite rare and usually not necessary.
