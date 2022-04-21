@@ -106,6 +106,13 @@ Practically speaking the return of investment (ROI) on studying and practicing f
 | Jump Game                                                 | Medium     | [Link](https://leetcode.com/problems/jump-game/)                                                       |           |
 | Word Break                                                | Medium     | [Link](https://leetcode.com/problems/word-break/)                                                      |           |
 
+## Areas to improve  
+1. Heaps  
+2. Quicksort and Mergesort  
+3. Greedy algorithms  
+4. Permutations  
+5. Palindromes (Manacher)  
+
 ## References:  
 
 [The Blind 50](https://www.techinterviewhandbook.org/best-practice-questions?fbclid=IwAR2nQGmFx_4cJbsw67kTW7wrFBcCU3p5M6GB6TBf8jwLCOmmZEkJoLKPyNw)  
