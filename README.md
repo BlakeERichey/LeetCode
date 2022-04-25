@@ -57,7 +57,7 @@ Next, data structures like trees, graphs and heaps. You should be familiar with 
 ### Optional
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
 | --------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------ | :-------: |
-| Maximum Depth of Binary Tree                              | Easy       | [Link](https://leetcode.com/problems/maximum-depth-of-binary-tree/)                                    |           |
+| Maximum Depth of Binary Tree                              | Easy       | [Link](https://leetcode.com/problems/maximum-depth-of-binary-tree/)                                    | ✔️         |
 | Same Tree                                                 | Easy       | [Link](https://leetcode.com/problems/same-tree/)                                                       |           |
 | Binary Tree Level Order Traversal                         | Medium     | [Link](https://leetcode.com/problems/binary-tree-level-order-traversal/)                               |           |
 | Encode and Decode Strings                                 | Medium     | [Link (Premium)](https://leetcode.com/problems/encode-and-decode-strings/)                             |           |
