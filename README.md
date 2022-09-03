@@ -52,7 +52,7 @@ Next, data structures like trees, graphs and heaps. You should be familiar with 
 | Clone Graph                                               | Medium     | [Link](https://leetcode.com/problems/clone-graph/)                                                     | ✔️         |
 | Course Schedule                                           | Medium     | [Link](https://leetcode.com/problems/course-schedule/)                                                 | ✔️         |
 | Serialize and Deserialize Binary Tree                     | Hard       | [Link](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)                           |           |
-| Binary Tree Maximum Path Sum                              | Hard       | [Link](https://leetcode.com/problems/binary-tree-maximum-path-sum/)                                    |           |
+| Binary Tree Maximum Path Sum                              | Hard       | [Link](https://leetcode.com/problems/binary-tree-maximum-path-sum/)                                    | ✔️         |
 
 ### Optional
 | Question                                                  | Difficulty | LeetCode                                                                                               | Completed |
